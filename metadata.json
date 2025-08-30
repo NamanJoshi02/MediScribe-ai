@@ -1,0 +1,7 @@
+{
+  "name": "MediScribe AI",
+  "description": "A web application for medical professionals to manage patient records. It features AI-powered tools to automatically generate visit notes and prescriptions from conversations, streamlining the record-keeping process.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
